@@ -1,0 +1,20 @@
+{
+  "name": "backend_new",
+  "version": "1.0.0",
+  "description": "a basic code deploy",
+  "keywords": [
+    "node",
+    "rai"
+  ],
+  "license": "ISC",
+  "author": "chirag raikar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
