@@ -6,6 +6,14 @@
     "node",
     "rai"
   ],
+  "homepage": "https://github.com/Chiragraikar08/raikarworld18#readme",
+  "bugs": {
+    "url": "https://github.com/Chiragraikar08/raikarworld18/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chiragraikar08/raikarworld18.git"
+  },
   "license": "ISC",
   "author": "chirag raikar",
   "type": "commonjs",
@@ -16,5 +24,6 @@
   "dependencies": {
     "dotenv": "^17.4.2",
     "express": "^5.2.1"
-  }
+  },
+  "devDependencies": {}
 }
